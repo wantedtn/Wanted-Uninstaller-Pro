@@ -1,4 +1,4 @@
-# 🔥 Wanted Uninstaller Pro 1.0.0
+# 🔥 Wanted Uninstaller Pro
 
 ### Take Control. Remove Completely. Keep Your PC Clean.
 
@@ -116,9 +116,3 @@ Your feedback helps improve Wanted Uninstaller Pro.
 <a href="https://github.com/wantedtn/Wanted-Uninstaller-Pro/releases">
   <img src="https://img.shields.io/badge/DOWNLOAD-LATEST_RELEASE-FF334F?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release">
 </a>
-
-\<p align="center">
-&#x20; \*\*WANTED SOFTWARE\*\*
-&#x20; \<br>
-&#x20; One Family. More Control. Better Windows Experience.
-\</p>
