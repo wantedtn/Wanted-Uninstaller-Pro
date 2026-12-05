@@ -8,6 +8,7 @@ Go beyond the standard Windows uninstaller. Remove unwanted programs, discover l
 
 **Part of the Wanted software family**, alongside Wanted Optimizer Pro and Wanted RAM Cleaner.
 
+<img width="1389" height="868" alt="image" src="https://github.com/user-attachments/assets/0193f41e-ef02-4569-aa0f-7ecdbf4ac4ae" />
 
 ---
 
