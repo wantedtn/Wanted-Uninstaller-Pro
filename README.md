@@ -9,7 +9,9 @@ Go beyond the standard Windows uninstaller. Remove unwanted programs, discover l
 **Part of the Wanted software family**, alongside Wanted Optimizer Pro and Wanted RAM Cleaner.
 🚀 Explore the Wanted Family
 
-<p align="center">   <a href="https://github.com/wantedtn/Wanted-Optimizer-Pro">     <img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Check out Wanted Optimizer Pro">   </a>   <a href="https://github.com/wantedtn/Wanted-Ram-Cleaner">     <img src="https://img.shields.io/badge/💾_CHECK_OUT-Wanted_RAM_Cleaner-20A464?style=for-the-badge" alt="Check out Wanted RAM Cleaner">   </a> </p>
+<p align="center">   <a href="https://github.com/wantedtn/Wanted-Optimizer-Pro">     <img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Check out Wanted Optimizer Pro">   </a>   <a href="https://github.com/wantedtn/Wanted-Ram-Cleaner">     <img src="https://img.shields.io/badge/💾_CHECK_OUT-Wanted_RAM_Cleaner-20A464?style=for-the-badge" alt="Check out Wanted RAM Cleaner">   </a> <a href="https://github.com/wantedtn/Wanted-Download-Manager">
+  <img src="https://img.shields.io/badge/📥_CHECK_OUT-Wanted_Download_Manager-D6A000?style=for-the-badge" alt="Check out Wanted Download Manager">
+</a></p>
 
 
 <img width="1389" height="868" alt="image" src="https://github.com/user-attachments/assets/0193f41e-ef02-4569-aa0f-7ecdbf4ac4ae" />
