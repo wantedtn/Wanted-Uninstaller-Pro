@@ -1,5 +1,5 @@
 # 🗑️ Wanted Uninstaller Pro
-<img width="1920" height="1080" alt="Untitled-3" src="https://github.com/user-attachments/assets/4a160e29-dd98-4d3b-8db0-0769aa31e850" />
+<img width="1600" height="1940" alt="features" src="https://github.com/user-attachments/assets/658e1285-a4f8-4e2b-82ce-5d2c53008d5f" />
 
 ### Uninstall Completely. Remove Leftovers. Keep Windows Clean.
 
@@ -188,5 +188,3 @@ Your feedback helps improve Wanted Uninstaller Pro.
 <p align="center">
   <strong>WANTED SOFTWARE</strong><br>
   One Family. More Control. Better Windows Experience.
-</p><img width="1920" height="1080" alt="Untitled-3" src="https://github.com/user-attachments/assets/3eee7cee-2311-4b02-82b4-83202c2d4b6d" />
-<img width="1920" height="1080" alt="Untitled-3" src="https://github.com/user-attachments/assets/4fd37e50-0272-4ec6-a24e-79a9e59be32d" />
