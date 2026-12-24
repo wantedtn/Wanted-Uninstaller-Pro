@@ -1,5 +1,5 @@
 # 🗑️ Wanted Uninstaller Pro
-<img width="1600" height="1940" alt="features" src="https://github.com/user-attachments/assets/658e1285-a4f8-4e2b-82ce-5d2c53008d5f" />
+<img width="1600" height="1910" alt="b2a46f46-3b86-4931-8a14-e3e06e34f123" src="https://github.com/user-attachments/assets/7c7b940f-5fae-4cad-b34f-4083be58d6d8" />
 
 ### Uninstall Completely. Remove Leftovers. Keep Windows Clean.
 
