@@ -10,13 +10,9 @@ From advanced uninstalling and leftover cleanup to duplicate detection, startup 
 **Part of the Wanted software family**, alongside Wanted Optimizer Pro, Wanted RAM Cleaner and Wanted Download Manager.
 
 ## 🚀 Explore the Wanted Family
-
-<p align="center">
-  <a href="https://github.com/wantedtn/Wanted-Optimizer-Pro"><img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Wanted Optimizer Pro"></a>
-  <a href="https://github.com/wantedtn/Wanted-Ram-Cleaner"><img src="https://img.shields.io/badge/💾_CHECK_OUT-Wanted_RAM_Cleaner-20A464?style=for-the-badge" alt="Wanted RAM Cleaner"></a>
-  <a href="https://github.com/wantedtn/Wanted-Download-Manager"><img src="https://img.shields.io/badge/📥_CHECK_OUT-Wanted_Download_Manager-D6A000?style=for-the-badge" alt="Wanted Download Manager"></a>
-</p>
-
+<a href="https://wantedapps.pages.dev/" target="_blank">
+  <img width="2560" height="1280" alt="Wanted Apps" src="https://github.com/user-attachments/assets/9feb3462-fb9b-453c-bf80-c852af9750d8" />
+</a>
 <!-- Add application screenshot here -->
 
 ---
